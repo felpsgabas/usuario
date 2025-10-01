@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Área do Usuário - Prato Justo</title>
+  <link rel="stylesheet" href="dashboard.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <div class="nav-container">
+        <div class="logo">
+          <div class="logo-icon">🍽️</div>
+          <h1>Prato Justo</h1>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">← Voltar para Home</a></li>
+          <li><a href="#dashboard" class="nav-link">Dashboard</a></li>
+          <li><a href="#doacoes" class="nav-link">Minhas Doações</a></li>
+          <li><a href="#configuracoes" class="nav-link">Configurações</a></li>
+        </ul>
+        <div class="header-actions">
+          <button id="logout-btn" class="btn-secondary">Sair</button>
+        </div>
+        <button class="mobile-menu-btn">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+      <div class="mobile-menu">
+        <ul class="mobile-nav-menu">
+          <li><a href="index.html" class="nav-link">← Voltar para Home</a></li>
+          <li><a href="#dashboard" class="nav-link">Dashboard</a></li>
+          <li><a href="#doacoes" class="nav-link">Minhas Doações</a></li>
+          <li><a href="#configuracoes" class="nav-link">Configurações</a></li>
+          <li><button id="mobile-logout-btn" class="btn-secondary mobile-btn">Sair</button></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="dashboard" class="user-area">
+      <div class="user-header">
+        <div class="user-info">
+          <div class="user-avatar">
+            <img
+              id="user-avatar-img"
+              src="https://i.pravatar.cc/100"
+              alt="Foto de perfil do usuário"
+            />
+          </div>
+          <div class="user-details">
+            <h2>Olá, <span id="user-name">Usuário</span>!</h2>
+            <p>E-mail: <span id="user-email">usuario@email.com</span></p>
+            <p>Membro desde <span id="join-date">01/01/2024</span></p>
+            <div class="user-badges">
+              <span class="badge donor-badge">Doador Ativo</span>
+              <span class="badge impact-badge">+50kg Doados</span>
+            </div>
+          </div>
+        </div>
+        <button id="profile-logout-btn" class="btn-logout">Sair</button>
+      </div>
+
+      <div class="user-dashboard">
+        <div class="dashboard-stats">
+          <div class="stat-card">
+            <div class="stat-icon">📦</div>
+            <div class="stat-info">
+              <h3 id="total-doacoes">25</h3>
+              <p>Doações Realizadas</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">❤️</div>
+            <div class="stat-info">
+              <h3 id="familias-ajudadas">15</h3>
+              <p>Famílias Ajudadas</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">⭐</div>
+            <div class="stat-info">
+              <h3 id="avaliacao-media">4.8</h3>
+              <p>Avaliação Média</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="recent-section">
+          <h3 id="doacoes">Suas Doações Recentes</h3>
+          <div class="donations-list">
+            <div class="donation-item">
+              <div class="donation-info">
+                <h4>10kg de Verduras</h4>
+                <p>Para: Comunidade Santa Maria</p>
+                <span class="donation-date">15/12/2024</span>
+              </div>
+              <div class="donation-status delivered">Entregue</div>
+            </div>
+            <div class="donation-item">
+              <div class="donation-info">
+                <h4>5kg de Arroz</h4>
+                <p>Para: Lar dos Idosos</p>
+                <span class="donation-date">12/12/2024</span>
+              </div>
+              <div class="donation-status pending">Pendente</div>
+            </div>
+            <div class="donation-item">
+              <div class="donation-info">
+                <h4>8kg de Frutas</h4>
+                <p>Para: Creche Esperança</p>
+                <span class="donation-date">10/12/2024</span>
+              </div>
+              <div class="donation-status delivered">Entregue</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="scheduled-section">
+          <h3>Próximas Doações</h3>
+          <div class="scheduled-list">
+            <div class="scheduled-item">
+              <div class="scheduled-date">
+                <span class="date-day">20</span>
+                <span class="date-month">DEZ</span>
+              </div>
+              <div class="scheduled-info">
+                <h4>Entrega de Legumes</h4>
+                <p>Centro Comunitário Jardim São Paulo</p>
+              </div>
+              <button class="btn-sm">Detalhes</button>
+            </div>
+            <div class="scheduled-item">
+              <div class="scheduled-date">
+                <span class="date-day">22</span>
+                <span class="date-month">DEZ</span>
+              </div>
+              <div class="scheduled-info">
+                <h4>Doação de Pães</h4>
+                <p>Associação Beneficente Luz</p>
+              </div>
+              <button class="btn-sm">Detalhes</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="quick-actions">
+          <h3>Ações Rápidas</h3>
+          <div class="action-buttons">
+            <button class="action-btn" data-action="nova-doacao">
+              <span class="action-icon">➕</span>
+              Nova Doação
+            </button>
+            <button class="action-btn" data-action="historico">
+              <span class="action-icon">📋</span>
+              Meu Histórico
+            </button>
+            <button class="action-btn" data-action="configuracoes">
+              <span class="action-icon">⚙️</span>
+              Configurações
+            </button>
+            <button class="action-btn" data-action="relatorios">
+              <span class="action-icon">📊</span>
+              Relatórios
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <div class="footer-logo">
+            <div class="logo-icon">🍽️</div>
+            <h3>Prato Justo</h3>
+          </div>
+          <p>Conectando solidariedade através da alimentação</p>
+          <div class="social-links">
+            <a href="#" class="social-link">📘</a>
+            <a href="#" class="social-link">📸</a>
+            <a href="#" class="social-link">🐦</a>
+            <a href="#" class="social-link">📧</a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h4>Links Rápidos</h4>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="index.html#sobre">Sobre Nós</a></li>
+            <li><a href="index.html#como-doar">Como Doar</a></li>
+            <li><a href="#impacto">Nosso Impacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Recursos</h4>
+          <ul>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Histórias</a></li>
+            <li><a href="#">Parceiros</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Contato</h4>
+          <div class="contact-info">
+            <p>📧 contato@pratojusto.org</p>
+            <p>📞 (11) 9999-9999</p>
+            <p>📍 São Paulo, Brasil</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 Prato Justo. Todos os direitos reservados.</p>
+        <div class="footer-links">
+          <a href="#">Privacidade</a>
+          <a href="#">Termos</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
